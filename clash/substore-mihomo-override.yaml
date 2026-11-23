@@ -19,7 +19,8 @@ proxy-groups:
   - {name: '🏗 自建', type: 'select', include-all-proxies: true, filter: '^\[自建\]', exclude-filter: '^\[自建\]DIRECT-'}
   - {name: 🀄 中转, type: select, proxies: [🚁 机场, 🚁 机场自动, "[自建]🇭🇰 Zouter香港", 📲 白嫖, 📲 白嫖自动, 🇭🇰 香港, 🇸🇬 狮城, 🇺🇲 美国, 🇯🇵 日本, 🇰🇷 韩国, 🇨🇳 台湾, 其它地区]}
   - {name: '💬 AI', <<: *pr}
-  - {name: 'OpenAI', <<: *pr, icon: 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/ChatGPT.png'}
+  - {name: 'OpenAI', <<: *pr, icon: 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/ChatGPT.png'}
+  - {name: 'Claude', <<: *pr, icon: 'https://testingcf.jsdelivr.net/npm/simple-icons@latest/icons/claude.svg'}
   - {name: 'Google', <<: *pr, icon: 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Google_Search.png'}
   - {name: 'Cloudflare@cn', <<: *pr, icon: 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Cloudflare.png'}
   - {name: '微软服务', <<: *pr, icon: 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Microsoft.png'}
@@ -72,6 +73,7 @@ rules:
   - RULE-SET,category-games@cn,Steam@cn
   - RULE-SET,cn_domain,🎯 全球直连
   - RULE-SET,openai,OpenAI
+  - RULE-SET,claude_domain,Claude
   - RULE-SET,google_domain,Google
   - RULE-SET,twitter_domain,Twitter
   - RULE-SET,meta_domain,Meta
@@ -97,6 +99,7 @@ rule-providers:
   AWAvenue-AD: {<<: *domain, url: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/raw/refs/heads/main/Filters/AWAvenue-Ads-Rule-Clash.mrs}
   category-ai-chat-!cn: {<<: *domain, url: https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-chat-!cn.mrs}
   openai: {<<: *domain, url: https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/openai.mrs}
+  claude_domain: {<<: *domain, url: https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/anthropic.mrs}
   telegram_domain: {<<: *domain, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs}
   github_domain: {<<: *domain, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs}
   cloudflare@cn: {<<: *domain, url: https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/cloudflare@cn.mrs}
