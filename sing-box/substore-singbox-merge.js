@@ -178,6 +178,14 @@ async function main() {
     });
   }
 
+  config.outbounds.forEach(outbound => {
+    if (outbound.tls && outbound.tls.certificate_sha256) {
+      delete outbound.tls.certificate_sha256;
+      // 如果节点是自签名证书导致连不上，可取消下面这行的注释：
+      // outbound.tls.insecure = true;
+    }
+  });
+
   $content = JSON.stringify(config, null, 2);
 }
 
