@@ -7,7 +7,7 @@
 
 group-anchor:
   pr: &pr {type: select, proxies: [🚀 节点选择, 🏗 自建, 🎯 全球直连, 🇭🇰 香港, 🇨🇳 台湾, 🇯🇵 日本, 🇸🇬 狮城, 🇺🇲 美国, 🇰🇷 韩国, 其它地区, 全部节点, ♻️ 自动选择]}
-  url-test: &url-test {type: 'url-test', url: "https://www.gstatic.com/generate_204", interval: 300}
+  url-test: &url-test {type: 'url-test', url: "https://www.google.com/generate_204", interval: 300}
 
 rule-anchor:
   ip: &ip {type: http, interval: 86400, behavior: ipcidr, format: mrs}
