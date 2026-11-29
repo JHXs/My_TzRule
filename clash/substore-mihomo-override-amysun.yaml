@@ -44,11 +44,11 @@ rules:
   - DST-PORT,3478,🚀 节点选择
   - RULE-SET,AWAvenue-AD,🛑 全球拦截
   - RULE-SET,private_domain,🎯 全球直连
+  - RULE-SET,cn_domain,🎯 全球直连
   - RULE-SET,openai,OpenAI
   - RULE-SET,google_domain,Google
   - RULE-SET,twitter_domain,Twitter
   - RULE-SET,meta_domain,Meta
-  - RULE-SET,cn_domain,🎯 全球直连
   - RULE-SET,geolocation-!cn,🚀 节点选择
 
   - RULE-SET,google_ip,🚀 节点选择,no-resolve
