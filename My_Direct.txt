@@ -28,6 +28,7 @@ PROCESS-NAME,tailscaled.exe
 PROCESS-NAME,trim-qbittorrent-nox
 PROCESS-NAME,qbittorrent-nox
 PROCESS-NAME,zerotier-one
+PROCESS-NAME,syncthing
 # steam-ua-proxy (Linux / Windows)
 PROCESS-NAME,steam-ua-proxy
 PROCESS-NAME,steam-ua-proxy.exe

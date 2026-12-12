@@ -29,6 +29,7 @@ proxy-groups:
   - {name: 'Meta', <<: *pr, icon: 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Facebook.png'}
   # - {name: 'Spotify', <<: *pr, icon: 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Spotify.png'}
   - {name: 'Bybit', <<: *pr}
+  - {name: 'Binance', <<: *pr}
   - {name: 'Steam@cn', <<: *pr, icon: 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Game.png'}
   - {name: 'epicgame', <<: *pr, icon: 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Epic_Games.png'}
   - {name: '🇯🇵 日本-自建', type: 'select', include-all-proxies: true, filter: '(?i)^\[自建\].*(日|jp|japan|🇯🇵)'}
@@ -80,6 +81,7 @@ rules:
   - RULE-SET,telegram_domain,Telegram
   # - RULE-SET,spotify_domain,Spotify
   - RULE-SET,bybit_domain,Bybit
+  - RULE-SET,binance_domain,Binance
   - RULE-SET,microsoft_domain,微软服务
   - RULE-SET,github_domain,🚀 节点选择
   - RULE-SET,geolocation-!cn,🚀 节点选择
@@ -106,6 +108,7 @@ rule-providers:
   google_domain: {<<: *domain, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs}
   # spotify_domain: {<<: *domain, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.mrs}
   bybit_domain: {<<: *domain, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bybit.mrs}
+  binance_domain: {<<: *domain, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/binance.mrs}
   microsoft_domain: {<<: *domain, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.mrs}
   steam@cn: {<<: *domain, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam@cn.mrs}
   epicgame: {<<: *domain, url: https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/epicgames.mrs}
